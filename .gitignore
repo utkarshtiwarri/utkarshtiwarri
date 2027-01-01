@@ -1,0 +1,24 @@
+# Ignore local OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Safeguard: prevent accidental commits of editable source/development files
+*.svg
+*.html
+*.htm
+*.py
+*.ps1
+*.sh
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.env
+.env.*
+*.bak
+node_modules/
+__pycache__/
